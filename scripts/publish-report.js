@@ -1,0 +1,10 @@
+const fs=require('node:fs');
+const path=require('node:path');
+const root=path.join(__dirname,'..');
+const name='web-application-security-assessment.pdf';
+const source=path.join(root,'report',name);
+const destination=path.join(root,'public','report',name);
+if(!fs.existsSync(source)) throw new Error(`Missing generated report: ${source}`);
+fs.mkdirSync(path.dirname(destination),{recursive:true});
+fs.copyFileSync(source,destination);
+console.log(`Published static PDF: ${destination}`);

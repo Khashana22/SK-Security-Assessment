@@ -1,0 +1,5 @@
+GET /api/profile HTTP/1.1
+Host: localhost:4173
+X-Lab-User: alice
+
+

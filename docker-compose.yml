@@ -1,0 +1,10 @@
+services:
+  acmeflow-lab:
+    image: node:22-alpine
+    working_dir: /app
+    volumes: [".:/app"]
+    command: ["node", "api/server.js"]
+    ports: ["4173:4173"]
+    environment:
+      PORT: "4173"
+      SECURITY_MODE: "${SECURITY_MODE:-vulnerable}"

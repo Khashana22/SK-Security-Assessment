@@ -1,0 +1,6 @@
+{
+  "labOnly": true,
+  "mode": "vulnerable",
+  "finding": "SK-WEB-002",
+  "capturedAt": "2026-09-07T23:16:20.721Z"
+}

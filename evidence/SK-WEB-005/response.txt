@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+
+{
+  "id": "u-alice",
+  "name": "Alice Analyst",
+  "org": "acme",
+  "role": "user",
+  "email": "alice@acmeflow.local",
+  "passwordResetToken": "lab-reset-token-not-a-secret"
+}

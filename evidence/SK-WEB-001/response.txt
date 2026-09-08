@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+
+{
+  "id": "p-orbit-9",
+  "org": "orbit",
+  "name": "Merger workspace",
+  "owner": "Charlie",
+  "budget": 72000,
+  "audit": {
+    "eventId": "26614766-525b-417e-9081-07f6b98007a9",
+    "action": "project.read",
+    "actor": "u-alice",
+    "outcome": "authorization_not_enforced",
+    "securityMode": "vulnerable",
+    "timestamp": "2026-09-07T23:16:20.681Z"
+  }
+}

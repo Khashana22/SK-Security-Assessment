@@ -1,0 +1,1367 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R] /Count 17 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 862 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.055 0.13 0.24 rg 0 0 612 792 re f
+0.72 0.87 0.31 rg 48 575 90 3 re f
+0.72 0.87 0.31 rg BT /F2 11 Tf 48 700 Td (SK SECURITY) Tj ET
+1 1 1 rg BT /F2 34 Tf 48 600 Td (SECURITY) Tj ET
+1 1 1 rg BT /F2 34 Tf 48 558 Td (ASSESSMENT REPORT) Tj ET
+0.88 0.92 0.96 rg BT /F1 15 Tf 48 505 Td (AcmeFlow - Simulated Web Application Penetration Test) Tj ET
+0.72 0.87 0.31 rg BT /F2 10 Tf 48 430 Td (Prepared by) Tj ET
+1 1 1 rg BT /F2 16 Tf 48 405 Td (Sayed Khashana) Tj ET
+0.88 0.92 0.96 rg BT /F1 11 Tf 48 382 Td (Web & API Security Researcher) Tj ET
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 105 Td (CLASSIFICATION: CONFIDENTIAL) Tj ET
+0.88 0.92 0.96 rg BT /F1 9 Tf 48 83 Td (LOCAL-ONLY TRAINING ENVIRONMENT) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5299 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.09 0.15 0.24 rg BT /F2 22 Tf 48 720 Td (1. Executive Summary) Tj ET
+0.84 0.87 0.9 RG 1 w 48 693 m 564 693 l S
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 676 Td (1.1 Overall Risk Rating) Tj ET
+0.84 0.87 0.9 RG 1 w 48 660 m 564 660 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 643 Td (The local AcmeFlow training assessment validated five weaknesses in vulnerable mode: two High, two) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 628 Td (Medium, and one Low. All five documented behaviors were remediated and successfully retested in) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 613 Td (SECURITY_MODE=secure. This result demonstrates the tested controls, not complete security of an) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 598 Td (application.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 575 Td (1.1.1 Overall Security Posture) Tj ET
+0.84 0.87 0.9 RG 1 w 48 559 m 564 559 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 542 Td (The vulnerable implementation demonstrated meaningful authorization, business-workflow,) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 527 Td (input-handling, and response-data weaknesses. Secure mode enforces tenant authorization,) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 512 Td (administrator role enforcement, server-side invoice amount calculation, encoded rendering, and) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 497 Td (response field allowlisting.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 474 Td (1.1.2 Attack Chain) Tj ET
+0.84 0.87 0.9 RG 1 w 48 458 m 564 458 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 441 Td (No complete attack chain was confirmed from the supplied evidence. The evidence supports individual) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 426 Td (security-boundary failures only.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 403 Td (1.1.3 What Worked) Tj ET
+0.84 0.87 0.9 RG 1 w 48 387 m 564 387 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 370 Td (Retest confirmed cross-tenant access was denied, privileged invitations require an administrator) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 355 Td (role, altered payment amounts are rejected, document rendering is encoded, and the profile response) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 340 Td (omits the training reset-token field.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 317 Td (1.2 Risk Analytics & Distribution) Tj ET
+0.84 0.87 0.9 RG 1 w 48 301 m 564 301 l S
+0.055 0.13 0.24 rg 48 264 180 20 re f
+1 1 1 rg BT /F2 7 Tf 53 270 Td (Severity) Tj ET
+0.055 0.13 0.24 rg 228 264 120 20 re f
+1 1 1 rg BT /F2 7 Tf 233 270 Td (Count) Tj ET
+0.055 0.13 0.24 rg 348 264 216 20 re f
+1 1 1 rg BT /F2 7 Tf 353 270 Td (Share) Tj ET
+0.97 0.975 0.97 rg 48 246 180 18 re f
+0.84 0.87 0.9 RG 1 w 48 246 m 228 246 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 252 Td (Critical) Tj ET
+0.97 0.975 0.97 rg 228 246 120 18 re f
+0.84 0.87 0.9 RG 1 w 228 246 m 348 246 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 233 252 Td (0) Tj ET
+0.97 0.975 0.97 rg 348 246 216 18 re f
+0.84 0.87 0.9 RG 1 w 348 246 m 564 246 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 353 252 Td (0%) Tj ET
+0.97 0.975 0.97 rg 48 228 180 18 re f
+0.84 0.87 0.9 RG 1 w 48 228 m 228 228 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 234 Td (High) Tj ET
+0.97 0.975 0.97 rg 228 228 120 18 re f
+0.84 0.87 0.9 RG 1 w 228 228 m 348 228 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 233 234 Td (2) Tj ET
+0.97 0.975 0.97 rg 348 228 216 18 re f
+0.84 0.87 0.9 RG 1 w 348 228 m 564 228 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 353 234 Td (40%) Tj ET
+0.97 0.975 0.97 rg 48 210 180 18 re f
+0.84 0.87 0.9 RG 1 w 48 210 m 228 210 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 216 Td (Medium) Tj ET
+0.97 0.975 0.97 rg 228 210 120 18 re f
+0.84 0.87 0.9 RG 1 w 228 210 m 348 210 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 233 216 Td (2) Tj ET
+0.97 0.975 0.97 rg 348 210 216 18 re f
+0.84 0.87 0.9 RG 1 w 348 210 m 564 210 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 353 216 Td (40%) Tj ET
+0.97 0.975 0.97 rg 48 192 180 18 re f
+0.84 0.87 0.9 RG 1 w 48 192 m 228 192 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 198 Td (Low) Tj ET
+0.97 0.975 0.97 rg 228 192 120 18 re f
+0.84 0.87 0.9 RG 1 w 228 192 m 348 192 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 233 198 Td (1) Tj ET
+0.97 0.975 0.97 rg 348 192 216 18 re f
+0.84 0.87 0.9 RG 1 w 348 192 m 564 192 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 353 198 Td (20%) Tj ET
+0.97 0.975 0.97 rg 48 174 180 18 re f
+0.84 0.87 0.9 RG 1 w 48 174 m 228 174 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 180 Td (Informational) Tj ET
+0.97 0.975 0.97 rg 228 174 120 18 re f
+0.84 0.87 0.9 RG 1 w 228 174 m 348 174 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 233 180 Td (0) Tj ET
+0.97 0.975 0.97 rg 348 174 216 18 re f
+0.84 0.87 0.9 RG 1 w 348 174 m 564 174 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 353 180 Td (0%) Tj ET
+0.97 0.975 0.97 rg 48 156 180 18 re f
+0.84 0.87 0.9 RG 1 w 48 156 m 228 156 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 162 Td (Total) Tj ET
+0.97 0.975 0.97 rg 228 156 120 18 re f
+0.84 0.87 0.9 RG 1 w 228 156 m 348 156 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 233 162 Td (5) Tj ET
+0.97 0.975 0.97 rg 348 156 216 18 re f
+0.84 0.87 0.9 RG 1 w 348 156 m 564 156 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 353 162 Td (100%) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 28 Td (Sayed Khashana - Web & API Security Researcher) Tj ET
+BT /F1 8 Tf 454 28 Td (Confidential | Page 2 of 17) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 5018 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.09 0.15 0.24 rg BT /F2 22 Tf 48 720 Td (2. Scope & Methodology) Tj ET
+0.84 0.87 0.9 RG 1 w 48 693 m 564 693 l S
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 676 Td (2.1 Engagement Details) Tj ET
+0.84 0.87 0.9 RG 1 w 48 660 m 564 660 l S
+0.055 0.13 0.24 rg 48 623 150 20 re f
+1 1 1 rg BT /F2 7 Tf 53 629 Td (Item) Tj ET
+0.055 0.13 0.24 rg 198 623 366 20 re f
+1 1 1 rg BT /F2 7 Tf 203 629 Td (Value) Tj ET
+0.97 0.975 0.97 rg 48 605 150 18 re f
+0.84 0.87 0.9 RG 1 w 48 605 m 198 605 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 611 Td (Target) Tj ET
+0.97 0.975 0.97 rg 198 605 366 18 re f
+0.84 0.87 0.9 RG 1 w 198 605 m 564 605 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 203 611 Td (AcmeFlow - Multi-Tenant Project Management SaaS) Tj ET
+0.97 0.975 0.97 rg 48 587 150 18 re f
+0.84 0.87 0.9 RG 1 w 48 587 m 198 587 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 593 Td (Assessment) Tj ET
+0.97 0.975 0.97 rg 198 587 366 18 re f
+0.84 0.87 0.9 RG 1 w 198 587 m 564 587 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 203 593 Td (Simulated Web Application Penetration Test) Tj ET
+0.97 0.975 0.97 rg 48 569 150 18 re f
+0.84 0.87 0.9 RG 1 w 48 569 m 198 569 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 575 Td (Environment) Tj ET
+0.97 0.975 0.97 rg 198 569 366 18 re f
+0.84 0.87 0.9 RG 1 w 198 569 m 564 569 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 203 575 Td (LOCAL-ONLY TRAINING ENVIRONMENT) Tj ET
+0.97 0.975 0.97 rg 48 551 150 18 re f
+0.84 0.87 0.9 RG 1 w 48 551 m 198 551 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 557 Td (In scope) Tj ET
+0.97 0.975 0.97 rg 198 551 366 18 re f
+0.84 0.87 0.9 RG 1 w 198 551 m 564 551 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 203 557 Td (REST API, Authentication, Authorization, Input Handling, Business Workflows) Tj ET
+0.97 0.975 0.97 rg 48 533 150 18 re f
+0.84 0.87 0.9 RG 1 w 48 533 m 198 533 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 539 Td (Out of scope) Tj ET
+0.97 0.975 0.97 rg 198 533 366 18 re f
+0.84 0.87 0.9 RG 1 w 198 533 m 564 533 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 203 539 Td (Denial of service, Social engineering, Third-party systems, Production systems) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 521 Td (2.2 Application Architecture & Endpoint Flow) Tj ET
+0.84 0.87 0.9 RG 1 w 48 505 m 564 505 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 488 Td (Inferred from observed implementation: a browser client reaches a Node HTTP application.) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 473 Td (Authentication context selects a controlled lab identity. REST endpoints apply authorization and) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 458 Td (business-logic decisions against in-memory synthetic data. No database, cloud infrastructure, or) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 443 Td (third-party service was confirmed.) Tj ET
+0.34 0.4 0.49 rg BT /F2 8 Tf 48 420 Td (FIGURE 1 - ACMEFLOW APPLICATION ARCHITECTURE) Tj ET
+0.09 0.15 0.24 rg BT /F2 10 Tf 55 403 Td (Client) Tj ET
+0.09 0.15 0.24 rg BT /F2 10 Tf 162 403 Td (Application) Tj ET
+0.09 0.15 0.24 rg BT /F2 10 Tf 290 403 Td (REST API) Tj ET
+0.09 0.15 0.24 rg BT /F2 10 Tf 397 403 Td (Authorization) Tj ET
+0.34 0.4 0.49 RG 1 w 104 395 m 154 395 l S
+0.34 0.4 0.49 RG 1 w 255 395 m 282 395 l S
+0.34 0.4 0.49 RG 1 w 365 395 m 389 395 l S
+0.34 0.4 0.49 rg BT /F1 8 Tf 55 377 Td (Browser) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 162 377 Td (Node HTTP) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 290 377 Td (Business logic) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 397 377 Td (Tenant / role checks) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 342 Td (2.3 Testing Methodology) Tj ET
+0.84 0.87 0.9 RG 1 w 48 326 m 564 326 l S
+0.09 0.15 0.24 rg BT /F1 9 Tf 48 309 Td (- Reconnaissance and attack-surface review) Tj ET
+0.09 0.15 0.24 rg BT /F1 9 Tf 48 294 Td (- Authentication and authorization review) Tj ET
+0.09 0.15 0.24 rg BT /F1 9 Tf 48 279 Td (- Object-level authorization \(BOLA/IDOR\) testing) Tj ET
+0.09 0.15 0.24 rg BT /F1 9 Tf 48 264 Td (- Function-level authorization testing) Tj ET
+0.09 0.15 0.24 rg BT /F1 9 Tf 48 249 Td (- Business-logic validation) Tj ET
+0.09 0.15 0.24 rg BT /F1 9 Tf 48 234 Td (- Input-handling and stored-XSS contract testing) Tj ET
+0.09 0.15 0.24 rg BT /F1 9 Tf 48 219 Td (- Sensitive-data exposure review) Tj ET
+0.09 0.15 0.24 rg BT /F1 9 Tf 48 204 Td (- Security regression testing and secure-mode retesting) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 189 Td (2.4 Limitations) Tj ET
+0.84 0.87 0.9 RG 1 w 48 173 m 564 173 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 156 Td (Testing was restricted to a synthetic local environment. No production systems, denial-of-service) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 141 Td (testing, social engineering, third-party systems, database service, MFA implementation, or live) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 126 Td (credential testing was assessed.) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 28 Td (Sayed Khashana - Web & API Security Researcher) Tj ET
+BT /F1 8 Tf 454 28 Td (Confidential | Page 3 of 17) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 6944 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.09 0.15 0.24 rg BT /F2 22 Tf 48 720 Td (3. Risk Summary) Tj ET
+0.84 0.87 0.9 RG 1 w 48 693 m 564 693 l S
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 676 Td (3.1 Findings Manifest) Tj ET
+0.84 0.87 0.9 RG 1 w 48 660 m 564 660 l S
+0.055 0.13 0.24 rg 48 623 78 20 re f
+1 1 1 rg BT /F2 7 Tf 53 629 Td (ID) Tj ET
+0.055 0.13 0.24 rg 126 623 220 20 re f
+1 1 1 rg BT /F2 7 Tf 131 629 Td (Finding) Tj ET
+0.055 0.13 0.24 rg 346 623 70 20 re f
+1 1 1 rg BT /F2 7 Tf 351 629 Td (Severity) Tj ET
+0.055 0.13 0.24 rg 416 623 72 20 re f
+1 1 1 rg BT /F2 7 Tf 421 629 Td (Status) Tj ET
+0.055 0.13 0.24 rg 488 623 76 20 re f
+1 1 1 rg BT /F2 7 Tf 493 629 Td (Confidence) Tj ET
+0.97 0.975 0.97 rg 48 605 78 18 re f
+0.84 0.87 0.9 RG 1 w 48 605 m 126 605 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 611 Td (SK-WEB-001) Tj ET
+0.97 0.975 0.97 rg 126 605 220 18 re f
+0.84 0.87 0.9 RG 1 w 126 605 m 346 605 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 131 611 Td (Broken Object Level Authorization) Tj ET
+0.97 0.975 0.97 rg 346 605 70 18 re f
+0.84 0.87 0.9 RG 1 w 346 605 m 416 605 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 351 611 Td (High) Tj ET
+0.97 0.975 0.97 rg 416 605 72 18 re f
+0.84 0.87 0.9 RG 1 w 416 605 m 488 605 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 421 611 Td (Resolved) Tj ET
+0.97 0.975 0.97 rg 488 605 76 18 re f
+0.84 0.87 0.9 RG 1 w 488 605 m 564 605 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 493 611 Td (Confirmed) Tj ET
+0.97 0.975 0.97 rg 48 587 78 18 re f
+0.84 0.87 0.9 RG 1 w 48 587 m 126 587 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 593 Td (SK-WEB-002) Tj ET
+0.97 0.975 0.97 rg 126 587 220 18 re f
+0.84 0.87 0.9 RG 1 w 126 587 m 346 587 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 131 593 Td (Broken Function Level Authorization) Tj ET
+0.97 0.975 0.97 rg 346 587 70 18 re f
+0.84 0.87 0.9 RG 1 w 346 587 m 416 587 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 351 593 Td (High) Tj ET
+0.97 0.975 0.97 rg 416 587 72 18 re f
+0.84 0.87 0.9 RG 1 w 416 587 m 488 587 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 421 593 Td (Resolved) Tj ET
+0.97 0.975 0.97 rg 488 587 76 18 re f
+0.84 0.87 0.9 RG 1 w 488 587 m 564 587 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 493 593 Td (Confirmed) Tj ET
+0.97 0.975 0.97 rg 48 569 78 18 re f
+0.84 0.87 0.9 RG 1 w 48 569 m 126 569 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 575 Td (SK-WEB-003) Tj ET
+0.97 0.975 0.97 rg 126 569 220 18 re f
+0.84 0.87 0.9 RG 1 w 126 569 m 346 569 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 131 575 Td (Client-Controlled Payment Amount) Tj ET
+0.97 0.975 0.97 rg 346 569 70 18 re f
+0.84 0.87 0.9 RG 1 w 346 569 m 416 569 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 351 575 Td (Medium) Tj ET
+0.97 0.975 0.97 rg 416 569 72 18 re f
+0.84 0.87 0.9 RG 1 w 416 569 m 488 569 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 421 575 Td (Resolved) Tj ET
+0.97 0.975 0.97 rg 488 569 76 18 re f
+0.84 0.87 0.9 RG 1 w 488 569 m 564 569 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 493 575 Td (Confirmed) Tj ET
+0.97 0.975 0.97 rg 48 551 78 18 re f
+0.84 0.87 0.9 RG 1 w 48 551 m 126 551 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 557 Td (SK-WEB-004) Tj ET
+0.97 0.975 0.97 rg 126 551 220 18 re f
+0.84 0.87 0.9 RG 1 w 126 551 m 346 551 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 131 557 Td (Stored XSS in Document Title) Tj ET
+0.97 0.975 0.97 rg 346 551 70 18 re f
+0.84 0.87 0.9 RG 1 w 346 551 m 416 551 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 351 557 Td (Medium) Tj ET
+0.97 0.975 0.97 rg 416 551 72 18 re f
+0.84 0.87 0.9 RG 1 w 416 551 m 488 551 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 421 557 Td (Resolved) Tj ET
+0.97 0.975 0.97 rg 488 551 76 18 re f
+0.84 0.87 0.9 RG 1 w 488 551 m 564 551 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 493 557 Td (Confirmed) Tj ET
+0.97 0.975 0.97 rg 48 533 78 18 re f
+0.84 0.87 0.9 RG 1 w 48 533 m 126 533 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 539 Td (SK-WEB-005) Tj ET
+0.97 0.975 0.97 rg 126 533 220 18 re f
+0.84 0.87 0.9 RG 1 w 126 533 m 346 533 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 131 539 Td (Sensitive Profile Data Exposure) Tj ET
+0.97 0.975 0.97 rg 346 533 70 18 re f
+0.84 0.87 0.9 RG 1 w 346 533 m 416 533 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 351 539 Td (Low) Tj ET
+0.97 0.975 0.97 rg 416 533 72 18 re f
+0.84 0.87 0.9 RG 1 w 416 533 m 488 533 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 421 539 Td (Resolved) Tj ET
+0.97 0.975 0.97 rg 488 533 76 18 re f
+0.84 0.87 0.9 RG 1 w 488 533 m 564 533 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 493 539 Td (Confirmed) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 521 Td (3.2 Vulnerability Categorization) Tj ET
+0.84 0.87 0.9 RG 1 w 48 505 m 564 505 l S
+0.055 0.13 0.24 rg 48 468 160 20 re f
+1 1 1 rg BT /F2 7 Tf 53 474 Td (Category) Tj ET
+0.055 0.13 0.24 rg 208 468 356 20 re f
+1 1 1 rg BT /F2 7 Tf 213 474 Td (Findings) Tj ET
+0.97 0.975 0.97 rg 48 450 160 18 re f
+0.84 0.87 0.9 RG 1 w 48 450 m 208 450 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 456 Td (Access control) Tj ET
+0.97 0.975 0.97 rg 208 450 356 18 re f
+0.84 0.87 0.9 RG 1 w 208 450 m 564 450 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 213 456 Td (SK-WEB-001, SK-WEB-002, SK-WEB-005) Tj ET
+0.97 0.975 0.97 rg 48 432 160 18 re f
+0.84 0.87 0.9 RG 1 w 48 432 m 208 432 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 438 Td (Business workflow) Tj ET
+0.97 0.975 0.97 rg 208 432 356 18 re f
+0.84 0.87 0.9 RG 1 w 208 432 m 564 432 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 213 438 Td (SK-WEB-003) Tj ET
+0.97 0.975 0.97 rg 48 414 160 18 re f
+0.84 0.87 0.9 RG 1 w 48 414 m 208 414 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 420 Td (Input handling) Tj ET
+0.97 0.975 0.97 rg 208 414 356 18 re f
+0.84 0.87 0.9 RG 1 w 208 414 m 564 414 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 213 420 Td (SK-WEB-004) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 402 Td (Testing Coverage) Tj ET
+0.84 0.87 0.9 RG 1 w 48 386 m 564 386 l S
+0.055 0.13 0.24 rg 48 349 258 20 re f
+1 1 1 rg BT /F2 7 Tf 53 355 Td (Tested / evidenced) Tj ET
+0.055 0.13 0.24 rg 306 349 258 20 re f
+1 1 1 rg BT /F2 7 Tf 311 355 Td (Not tested / out of scope) Tj ET
+0.97 0.975 0.97 rg 48 291 258 58 re f
+0.84 0.87 0.9 RG 1 w 48 291 m 306 291 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 337 Td (Authentication and authorization review; Object-level authorization) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 327 Td (\(BOLA/IDOR\) testing; Function-level authorization testing;) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 317 Td (Business-logic validation; Input-handling and stored-XSS contract) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 307 Td (testing; Sensitive-data exposure review; Security regression testing) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 297 Td (and secure-mode retesting) Tj ET
+0.97 0.975 0.97 rg 306 291 258 58 re f
+0.84 0.87 0.9 RG 1 w 306 291 m 564 291 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 311 337 Td (Denial of service; Social engineering; Third-party systems;) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 311 327 Td (Production systems; comprehensive coverage not claimed.) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 28 Td (Sayed Khashana - Web & API Security Researcher) Tj ET
+BT /F1 8 Tf 454 28 Td (Confidential | Page 4 of 17) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 4835 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.09 0.15 0.24 rg BT /F2 22 Tf 48 720 Td (SK-WEB-001 - Broken Object Level Authorization) Tj ET
+0.84 0.87 0.9 RG 1 w 48 693 m 564 693 l S
+0.34 0.4 0.49 rg BT /F2 8 Tf 48 676 Td (HIGH | CONFIRMED | RESOLVED) Tj ET
+0.055 0.13 0.24 rg 48 639 130 20 re f
+1 1 1 rg BT /F2 7 Tf 53 645 Td (Attribute) Tj ET
+0.055 0.13 0.24 rg 178 639 386 20 re f
+1 1 1 rg BT /F2 7 Tf 183 645 Td (Assessment) Tj ET
+0.97 0.975 0.97 rg 48 621 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 621 m 178 621 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 627 Td (CVSS 3.1) Tj ET
+0.97 0.975 0.97 rg 178 621 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 621 m 564 621 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 627 Td (Not formally scored - the evidence supports severity classification but not a full vector calculation.) Tj ET
+0.97 0.975 0.97 rg 48 603 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 603 m 178 603 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 609 Td (OWASP) Tj ET
+0.97 0.975 0.97 rg 178 603 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 603 m 564 603 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 609 Td (OWASP Top 10 2021 A01 - Broken Access Control) Tj ET
+0.97 0.975 0.97 rg 48 585 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 585 m 178 585 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 591 Td (CWE) Tj ET
+0.97 0.975 0.97 rg 178 585 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 585 m 564 585 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 591 Td (CWE-639 - Authorization Bypass Through User-Controlled Key) Tj ET
+0.97 0.975 0.97 rg 48 567 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 567 m 178 567 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 573 Td (Likelihood) Tj ET
+0.97 0.975 0.97 rg 178 567 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 567 m 564 567 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 573 Td (High) Tj ET
+0.97 0.975 0.97 rg 48 549 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 549 m 178 549 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 555 Td (Effort) Tj ET
+0.97 0.975 0.97 rg 178 549 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 549 m 564 549 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 555 Td (Low) Tj ET
+0.97 0.975 0.97 rg 48 531 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 531 m 178 531 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 537 Td (Impact) Tj ET
+0.97 0.975 0.97 rg 178 531 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 531 m 564 531 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 537 Td (High) Tj ET
+0.97 0.975 0.97 rg 48 513 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 513 m 178 513 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 519 Td (Attack surface) Tj ET
+0.97 0.975 0.97 rg 178 513 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 513 m 564 513 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 519 Td (Authenticated REST API project identifier) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 501 Td (Technical Analysis) Tj ET
+0.84 0.87 0.9 RG 1 w 48 485 m 564 485 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 468 Td (The endpoint returned an object belonging to a different tenant when the object identifier was) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 453 Td (modified without changing the authenticated principal.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 430 Td (Hypothesis) Tj ET
+0.84 0.87 0.9 RG 1 w 48 414 m 564 414 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 397 Td (Changing a project identifier while retaining Alice as the authenticated lab user may return an) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 382 Td (object owned by another tenant.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 359 Td (Validation) Tj ET
+0.84 0.87 0.9 RG 1 w 48 343 m 564 343 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 326 Td (The controlled request used Alice and requested p-orbit-9, an Orbit project. Vulnerable mode returned) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 311 Td (200 OK with Orbit project data.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 288 Td (Impact) Tj ET
+0.84 0.87 0.9 RG 1 w 48 272 m 564 272 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 255 Td (Cross-tenant project details, including the synthetic budget field, could be disclosed.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 232 Td (Root Cause) Tj ET
+0.84 0.87 0.9 RG 1 w 48 216 m 564 216 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 199 Td (The vulnerable path performs object lookup without comparing project organization to the actor) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 184 Td (organization.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 161 Td (Remediation) Tj ET
+0.84 0.87 0.9 RG 1 w 48 145 m 564 145 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 128 Td (Enforce a server-side tenant comparison after every project lookup.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 105 Td (Retest) Tj ET
+0.84 0.87 0.9 RG 1 w 48 89 m 564 89 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 72 Td (Secure mode returns 403 Forbidden with tenant_access_denied.) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 28 Td (Sayed Khashana - Web & API Security Researcher) Tj ET
+BT /F1 8 Tf 454 28 Td (Confidential | Page 5 of 17) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 2082 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 720 Td (Evidence) Tj ET
+0.84 0.87 0.9 RG 1 w 48 704 m 564 704 l S
+0.34 0.4 0.49 rg BT /F2 8 Tf 48 687 Td (FIGURE 6 - LOCAL CONTROLLED REQUEST AND RESPONSE EVIDENCE) Tj ET
+0.09 0.15 0.24 rg BT /F2 9 Tf 48 670 Td (Request) Tj ET
+0.055 0.13 0.24 rg 48 614 516 44 re f
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 644 Td (GET /api/projects/p-orbit-9 HTTP/1.1) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 634 Td (Host: localhost:4173) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 624 Td (X-Lab-User: alice) Tj ET
+0.09 0.15 0.24 rg BT /F2 9 Tf 48 602 Td (Response) Tj ET
+0.055 0.13 0.24 rg 48 440 516 150 re f
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 576 Td (HTTP/1.1 200 OK) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 566 Td () Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 556 Td ({) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 546 Td (  "id": "p-orbit-9",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 536 Td (  "org": "orbit",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 526 Td (  "name": "Merger workspace",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 516 Td (  "owner": "Charlie",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 506 Td (  "budget": 72000,) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 496 Td (  "audit": {) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 486 Td (    "eventId": "26614766-525b-417e-9081-07f6b98007a9",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 476 Td (    "action": "project.read",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 466 Td (    "actor": "u-alice",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 456 Td (    "outcome": "authorization_not_enforced",) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 428 Td (Caption: Captured from the controlled local AcmeFlow server in vulnerable mode. Values are synthetic training data; no) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 417 Td (production system was tested.) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 28 Td (Sayed Khashana - Web & API Security Researcher) Tj ET
+BT /F1 8 Tf 454 28 Td (Confidential | Page 6 of 17) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 4677 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.09 0.15 0.24 rg BT /F2 22 Tf 48 720 Td (SK-WEB-002 - Broken Function Level Authorization) Tj ET
+0.84 0.87 0.9 RG 1 w 48 693 m 564 693 l S
+0.34 0.4 0.49 rg BT /F2 8 Tf 48 676 Td (HIGH | CONFIRMED | RESOLVED) Tj ET
+0.055 0.13 0.24 rg 48 639 130 20 re f
+1 1 1 rg BT /F2 7 Tf 53 645 Td (Attribute) Tj ET
+0.055 0.13 0.24 rg 178 639 386 20 re f
+1 1 1 rg BT /F2 7 Tf 183 645 Td (Assessment) Tj ET
+0.97 0.975 0.97 rg 48 621 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 621 m 178 621 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 627 Td (CVSS 3.1) Tj ET
+0.97 0.975 0.97 rg 178 621 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 621 m 564 621 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 627 Td (Not formally scored - the evidence supports severity classification but not a full vector calculation.) Tj ET
+0.97 0.975 0.97 rg 48 603 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 603 m 178 603 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 609 Td (OWASP) Tj ET
+0.97 0.975 0.97 rg 178 603 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 603 m 564 603 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 609 Td (OWASP Top 10 2021 A01 - Broken Access Control) Tj ET
+0.97 0.975 0.97 rg 48 585 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 585 m 178 585 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 591 Td (CWE) Tj ET
+0.97 0.975 0.97 rg 178 585 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 585 m 564 585 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 591 Td (CWE-285 - Improper Authorization) Tj ET
+0.97 0.975 0.97 rg 48 567 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 567 m 178 567 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 573 Td (Likelihood) Tj ET
+0.97 0.975 0.97 rg 178 567 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 567 m 564 567 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 573 Td (High) Tj ET
+0.97 0.975 0.97 rg 48 549 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 549 m 178 549 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 555 Td (Effort) Tj ET
+0.97 0.975 0.97 rg 178 549 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 549 m 564 549 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 555 Td (Low) Tj ET
+0.97 0.975 0.97 rg 48 531 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 531 m 178 531 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 537 Td (Impact) Tj ET
+0.97 0.975 0.97 rg 178 531 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 531 m 564 531 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 537 Td (High) Tj ET
+0.97 0.975 0.97 rg 48 513 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 513 m 178 513 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 519 Td (Attack surface) Tj ET
+0.97 0.975 0.97 rg 178 513 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 513 m 564 513 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 519 Td (Privileged administrator invitation API) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 501 Td (Technical Analysis) Tj ET
+0.84 0.87 0.9 RG 1 w 48 485 m 564 485 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 468 Td (The privileged function was executed by a principal without the required administrator role.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 445 Td (Hypothesis) Tj ET
+0.84 0.87 0.9 RG 1 w 48 429 m 564 429 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 412 Td (A manager may be able to call an administrator-only function directly if role enforcement is absent) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 397 Td (server-side.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 374 Td (Validation) Tj ET
+0.84 0.87 0.9 RG 1 w 48 358 m 564 358 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 341 Td (The controlled Bob manager request created an admin-role invitation in vulnerable mode with 201) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 326 Td (Created.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 303 Td (Impact) Tj ET
+0.84 0.87 0.9 RG 1 w 48 287 m 564 287 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 270 Td (An unauthorized invitation could lead to tenant administration capability in the simulated workflow.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 247 Td (Root Cause) Tj ET
+0.84 0.87 0.9 RG 1 w 48 231 m 564 231 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 214 Td (The vulnerable route has no server-side administrator role gate.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 191 Td (Remediation) Tj ET
+0.84 0.87 0.9 RG 1 w 48 175 m 564 175 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 158 Td (Require role=admin on the server before processing the invitation.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 135 Td (Retest) Tj ET
+0.84 0.87 0.9 RG 1 w 48 119 m 564 119 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 102 Td (Secure mode returns 403 Forbidden with admin_role_required.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 79 Td (Evidence) Tj ET
+0.84 0.87 0.9 RG 1 w 48 63 m 564 63 l S
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 28 Td (Sayed Khashana - Web & API Security Researcher) Tj ET
+BT /F1 8 Tf 454 28 Td (Confidential | Page 7 of 17) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 2169 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.34 0.4 0.49 rg BT /F2 8 Tf 48 720 Td (FIGURE 7 - LOCAL CONTROLLED REQUEST AND RESPONSE EVIDENCE) Tj ET
+0.09 0.15 0.24 rg BT /F2 9 Tf 48 703 Td (Request) Tj ET
+0.055 0.13 0.24 rg 48 627 516 64 re f
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 677 Td (POST /api/admin/users/invite HTTP/1.1) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 667 Td (Host: localhost:4173) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 657 Td (X-Lab-User: bob) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 647 Td () Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 637 Td ({"email":"controlled-user@lab.local","role":"admin"}) Tj ET
+0.09 0.15 0.24 rg BT /F2 9 Tf 48 615 Td (Response) Tj ET
+0.055 0.13 0.24 rg 48 453 516 150 re f
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 589 Td (HTTP/1.1 201 Created) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 579 Td () Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 569 Td ({) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 559 Td (  "invited": "controlled-user@lab.local",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 549 Td (  "role": "admin",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 539 Td (  "audit": {) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 529 Td (    "eventId": "ce5494a6-3799-4979-8967-56289272f8c7",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 519 Td (    "action": "admin.invite",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 509 Td (    "actor": "u-bob",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 499 Td (    "outcome": "function_authorization_missing",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 489 Td (    "securityMode": "vulnerable",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 479 Td (    "timestamp": "2026-09-07T23:16:20.716Z") Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 469 Td (  }) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 441 Td (Caption: Captured from the controlled local AcmeFlow server in vulnerable mode. Values are synthetic training data; no) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 430 Td (production system was tested.) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 28 Td (Sayed Khashana - Web & API Security Researcher) Tj ET
+BT /F1 8 Tf 454 28 Td (Confidential | Page 8 of 17) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 4717 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.09 0.15 0.24 rg BT /F2 22 Tf 48 720 Td (SK-WEB-003 - Client-Controlled Payment Amount) Tj ET
+0.84 0.87 0.9 RG 1 w 48 693 m 564 693 l S
+0.34 0.4 0.49 rg BT /F2 8 Tf 48 676 Td (MEDIUM | CONFIRMED | RESOLVED) Tj ET
+0.055 0.13 0.24 rg 48 639 130 20 re f
+1 1 1 rg BT /F2 7 Tf 53 645 Td (Attribute) Tj ET
+0.055 0.13 0.24 rg 178 639 386 20 re f
+1 1 1 rg BT /F2 7 Tf 183 645 Td (Assessment) Tj ET
+0.97 0.975 0.97 rg 48 621 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 621 m 178 621 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 627 Td (CVSS 3.1) Tj ET
+0.97 0.975 0.97 rg 178 621 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 621 m 564 621 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 627 Td (Not formally scored - the evidence supports severity classification but not a full vector calculation.) Tj ET
+0.97 0.975 0.97 rg 48 603 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 603 m 178 603 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 609 Td (OWASP) Tj ET
+0.97 0.975 0.97 rg 178 603 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 603 m 564 603 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 609 Td (OWASP Top 10 2021 A04 - Insecure Design) Tj ET
+0.97 0.975 0.97 rg 48 585 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 585 m 178 585 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 591 Td (CWE) Tj ET
+0.97 0.975 0.97 rg 178 585 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 585 m 564 585 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 591 Td (CWE-841 - Improper Enforcement of Behavioral Workflow) Tj ET
+0.97 0.975 0.97 rg 48 567 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 567 m 178 567 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 573 Td (Likelihood) Tj ET
+0.97 0.975 0.97 rg 178 567 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 567 m 564 567 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 573 Td (Medium) Tj ET
+0.97 0.975 0.97 rg 48 549 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 549 m 178 549 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 555 Td (Effort) Tj ET
+0.97 0.975 0.97 rg 178 549 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 549 m 564 549 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 555 Td (Low) Tj ET
+0.97 0.975 0.97 rg 48 531 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 531 m 178 531 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 537 Td (Impact) Tj ET
+0.97 0.975 0.97 rg 178 531 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 531 m 564 531 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 537 Td (Medium) Tj ET
+0.97 0.975 0.97 rg 48 513 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 513 m 178 513 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 519 Td (Attack surface) Tj ET
+0.97 0.975 0.97 rg 178 513 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 513 m 564 513 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 519 Td (Authenticated billing workflow) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 501 Td (Technical Analysis) Tj ET
+0.84 0.87 0.9 RG 1 w 48 485 m 564 485 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 468 Td (The workflow accepted a client-controlled value for a server-owned financial decision.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 445 Td (Hypothesis) Tj ET
+0.84 0.87 0.9 RG 1 w 48 429 m 564 429 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 412 Td (The payment endpoint may trust a client-supplied amount rather than resolve the invoice total) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 397 Td (server-side.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 374 Td (Validation) Tj ET
+0.84 0.87 0.9 RG 1 w 48 358 m 564 358 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 341 Td (A controlled request posted amount=1 for the USD 1200 lab invoice. Vulnerable mode returned 200 OK) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 326 Td (and acceptedAmount=1.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 303 Td (Impact) Tj ET
+0.84 0.87 0.9 RG 1 w 48 287 m 564 287 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 270 Td (Invoice integrity can be impaired in the simulated billing workflow.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 247 Td (Root Cause) Tj ET
+0.84 0.87 0.9 RG 1 w 48 231 m 564 231 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 214 Td (The vulnerable path accepts request amount without checking the authoritative invoice total.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 191 Td (Remediation) Tj ET
+0.84 0.87 0.9 RG 1 w 48 175 m 564 175 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 158 Td (Calculate and validate the payable amount from server-side invoice state.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 135 Td (Retest) Tj ET
+0.84 0.87 0.9 RG 1 w 48 119 m 564 119 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 102 Td (Secure mode returns 422 with server_calculated_total_required for an altered total.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 79 Td (Evidence) Tj ET
+0.84 0.87 0.9 RG 1 w 48 63 m 564 63 l S
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 28 Td (Sayed Khashana - Web & API Security Researcher) Tj ET
+BT /F1 8 Tf 454 28 Td (Confidential | Page 9 of 17) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 2144 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.34 0.4 0.49 rg BT /F2 8 Tf 48 720 Td (FIGURE 9 - LOCAL CONTROLLED REQUEST AND RESPONSE EVIDENCE) Tj ET
+0.09 0.15 0.24 rg BT /F2 9 Tf 48 703 Td (Request) Tj ET
+0.055 0.13 0.24 rg 48 627 516 64 re f
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 677 Td (POST /api/invoices/i-acme-77/pay HTTP/1.1) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 667 Td (Host: localhost:4173) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 657 Td (X-Lab-User: alice) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 647 Td () Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 637 Td ({"amount":1,"currency":"USD"}) Tj ET
+0.09 0.15 0.24 rg BT /F2 9 Tf 48 615 Td (Response) Tj ET
+0.055 0.13 0.24 rg 48 453 516 150 re f
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 589 Td (HTTP/1.1 200 OK) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 579 Td () Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 569 Td ({) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 559 Td (  "invoice": "i-acme-77",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 549 Td (  "acceptedAmount": 1,) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 539 Td (  "status": "paid",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 529 Td (  "audit": {) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 519 Td (    "eventId": "642b7b78-6de6-41ed-8157-1cc66a836b2e",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 509 Td (    "action": "invoice.pay",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 499 Td (    "actor": "u-alice",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 489 Td (    "outcome": "client_amount_trusted",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 479 Td (    "securityMode": "vulnerable",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 469 Td (    "timestamp": "2026-09-07T23:16:20.726Z") Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 441 Td (Caption: Captured from the controlled local AcmeFlow server in vulnerable mode. Values are synthetic training data; no) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 430 Td (production system was tested.) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 28 Td (Sayed Khashana - Web & API Security Researcher) Tj ET
+BT /F1 8 Tf 454 28 Td (Confidential | Page 10 of 17) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 4758 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.09 0.15 0.24 rg BT /F2 22 Tf 48 720 Td (SK-WEB-004 - Stored XSS in Document Title) Tj ET
+0.84 0.87 0.9 RG 1 w 48 693 m 564 693 l S
+0.34 0.4 0.49 rg BT /F2 8 Tf 48 676 Td (MEDIUM | CONFIRMED | RESOLVED) Tj ET
+0.055 0.13 0.24 rg 48 639 130 20 re f
+1 1 1 rg BT /F2 7 Tf 53 645 Td (Attribute) Tj ET
+0.055 0.13 0.24 rg 178 639 386 20 re f
+1 1 1 rg BT /F2 7 Tf 183 645 Td (Assessment) Tj ET
+0.97 0.975 0.97 rg 48 621 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 621 m 178 621 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 627 Td (CVSS 3.1) Tj ET
+0.97 0.975 0.97 rg 178 621 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 621 m 564 621 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 627 Td (Not formally scored - the evidence supports severity classification but not a full vector calculation.) Tj ET
+0.97 0.975 0.97 rg 48 603 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 603 m 178 603 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 609 Td (OWASP) Tj ET
+0.97 0.975 0.97 rg 178 603 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 603 m 564 603 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 609 Td (OWASP Top 10 2021 A03 - Injection) Tj ET
+0.97 0.975 0.97 rg 48 585 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 585 m 178 585 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 591 Td (CWE) Tj ET
+0.97 0.975 0.97 rg 178 585 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 585 m 564 585 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 591 Td (CWE-79 - Improper Neutralization of Input During Web Page Generation) Tj ET
+0.97 0.975 0.97 rg 48 567 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 567 m 178 567 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 573 Td (Likelihood) Tj ET
+0.97 0.975 0.97 rg 178 567 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 567 m 564 567 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 573 Td (Medium) Tj ET
+0.97 0.975 0.97 rg 48 549 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 549 m 178 549 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 555 Td (Effort) Tj ET
+0.97 0.975 0.97 rg 178 549 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 549 m 564 549 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 555 Td (Low) Tj ET
+0.97 0.975 0.97 rg 48 531 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 531 m 178 531 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 537 Td (Impact) Tj ET
+0.97 0.975 0.97 rg 178 531 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 531 m 564 531 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 537 Td (Medium) Tj ET
+0.97 0.975 0.97 rg 48 513 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 513 m 178 513 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 519 Td (Attack surface) Tj ET
+0.97 0.975 0.97 rg 178 513 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 513 m 564 513 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 519 Td (Stored document-title rendering contract) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 501 Td (Technical Analysis) Tj ET
+0.84 0.87 0.9 RG 1 w 48 485 m 564 485 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 468 Td (Untrusted document-title content reaches a raw HTML rendering contract; execution is not claimed) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 453 Td (because it was not evidenced.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 430 Td (Hypothesis) Tj ET
+0.84 0.87 0.9 RG 1 w 48 414 m 564 414 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 397 Td (A document title may be persisted and rendered as raw HTML.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 374 Td (Validation) Tj ET
+0.84 0.87 0.9 RG 1 w 48 358 m 564 358 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 341 Td (The controlled lab contract records raw_html rendering in vulnerable mode. No browser-script) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 326 Td (execution evidence was captured.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 303 Td (Impact) Tj ET
+0.84 0.87 0.9 RG 1 w 48 287 m 564 287 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 270 Td (Unsafe rendering can affect user-interface integrity and session-context actions when rendered in a) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 255 Td (browser.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 232 Td (Root Cause) Tj ET
+0.84 0.87 0.9 RG 1 w 48 216 m 564 216 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 199 Td (The vulnerable contract identifies stored titles as raw HTML rather than encoded content.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 176 Td (Remediation) Tj ET
+0.84 0.87 0.9 RG 1 w 48 160 m 564 160 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 143 Td (Render untrusted titles as text and use reviewed contextual encoding or sanitization where markup is) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 128 Td (required.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 105 Td (Retest) Tj ET
+0.84 0.87 0.9 RG 1 w 48 89 m 564 89 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 72 Td (Secure mode reports encoded rendering.) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 28 Td (Sayed Khashana - Web & API Security Researcher) Tj ET
+BT /F1 8 Tf 454 28 Td (Confidential | Page 11 of 17) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 1115 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 720 Td (Evidence) Tj ET
+0.84 0.87 0.9 RG 1 w 48 704 m 564 704 l S
+0.34 0.4 0.49 rg BT /F2 8 Tf 48 687 Td (FIGURE 12 - LOCAL CONTROLLED REQUEST AND RESPONSE EVIDENCE) Tj ET
+0.09 0.15 0.24 rg BT /F2 9 Tf 48 670 Td (Request) Tj ET
+0.055 0.13 0.24 rg 48 634 516 24 re f
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 644 Td (No captured file is available.) Tj ET
+0.09 0.15 0.24 rg BT /F2 9 Tf 48 622 Td (Response) Tj ET
+0.055 0.13 0.24 rg 48 586 516 24 re f
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 596 Td (No captured file is available.) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 574 Td (Caption: Captured from the controlled local AcmeFlow server in vulnerable mode. Values are synthetic training data; no) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 563 Td (production system was tested.) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 28 Td (Sayed Khashana - Web & API Security Researcher) Tj ET
+BT /F1 8 Tf 454 28 Td (Confidential | Page 12 of 17) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 4641 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.09 0.15 0.24 rg BT /F2 22 Tf 48 720 Td (SK-WEB-005 - Sensitive Profile Data Exposure) Tj ET
+0.84 0.87 0.9 RG 1 w 48 693 m 564 693 l S
+0.34 0.4 0.49 rg BT /F2 8 Tf 48 676 Td (LOW | CONFIRMED | RESOLVED) Tj ET
+0.055 0.13 0.24 rg 48 639 130 20 re f
+1 1 1 rg BT /F2 7 Tf 53 645 Td (Attribute) Tj ET
+0.055 0.13 0.24 rg 178 639 386 20 re f
+1 1 1 rg BT /F2 7 Tf 183 645 Td (Assessment) Tj ET
+0.97 0.975 0.97 rg 48 621 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 621 m 178 621 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 627 Td (CVSS 3.1) Tj ET
+0.97 0.975 0.97 rg 178 621 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 621 m 564 621 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 627 Td (Not formally scored - the evidence supports severity classification but not a full vector calculation.) Tj ET
+0.97 0.975 0.97 rg 48 603 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 603 m 178 603 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 609 Td (OWASP) Tj ET
+0.97 0.975 0.97 rg 178 603 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 603 m 564 603 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 609 Td (OWASP Top 10 2021 A01 - Broken Access Control) Tj ET
+0.97 0.975 0.97 rg 48 585 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 585 m 178 585 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 591 Td (CWE) Tj ET
+0.97 0.975 0.97 rg 178 585 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 585 m 564 585 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 591 Td (CWE-200 - Exposure of Sensitive Information to an Unauthorized Actor) Tj ET
+0.97 0.975 0.97 rg 48 567 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 567 m 178 567 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 573 Td (Likelihood) Tj ET
+0.97 0.975 0.97 rg 178 567 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 567 m 564 567 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 573 Td (Medium) Tj ET
+0.97 0.975 0.97 rg 48 549 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 549 m 178 549 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 555 Td (Effort) Tj ET
+0.97 0.975 0.97 rg 178 549 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 549 m 564 549 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 555 Td (Low) Tj ET
+0.97 0.975 0.97 rg 48 531 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 531 m 178 531 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 537 Td (Impact) Tj ET
+0.97 0.975 0.97 rg 178 531 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 531 m 564 531 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 537 Td (Low) Tj ET
+0.97 0.975 0.97 rg 48 513 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 513 m 178 513 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 519 Td (Attack surface) Tj ET
+0.97 0.975 0.97 rg 178 513 386 18 re f
+0.84 0.87 0.9 RG 1 w 178 513 m 564 513 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 519 Td (Authenticated profile response) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 501 Td (Technical Analysis) Tj ET
+0.84 0.87 0.9 RG 1 w 48 485 m 564 485 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 468 Td (The API returns an unnecessary sensitive training field in its profile representation.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 445 Td (Hypothesis) Tj ET
+0.84 0.87 0.9 RG 1 w 48 429 m 564 429 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 412 Td (The profile response may include fields not required by the caller.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 389 Td (Validation) Tj ET
+0.84 0.87 0.9 RG 1 w 48 373 m 564 373 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 356 Td (The vulnerable local response includes passwordResetToken, explicitly marked as a lab-only token.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 333 Td (Impact) Tj ET
+0.84 0.87 0.9 RG 1 w 48 317 m 564 317 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 300 Td (Excess response data increases account-recovery exposure if analogous fields are live.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 277 Td (Root Cause) Tj ET
+0.84 0.87 0.9 RG 1 w 48 261 m 564 261 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 244 Td (The vulnerable response constructs the profile without an explicit field allowlist.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 221 Td (Remediation) Tj ET
+0.84 0.87 0.9 RG 1 w 48 205 m 564 205 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 188 Td (Use a response allowlist that returns only fields required by the client.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 165 Td (Retest) Tj ET
+0.84 0.87 0.9 RG 1 w 48 149 m 564 149 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 132 Td (Secure mode omits passwordResetToken.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 109 Td (Evidence) Tj ET
+0.84 0.87 0.9 RG 1 w 48 93 m 564 93 l S
+0.34 0.4 0.49 rg BT /F2 8 Tf 48 76 Td (FIGURE 13 - LOCAL CONTROLLED REQUEST AND RESPONSE EVIDENCE) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 28 Td (Sayed Khashana - Web & API Security Researcher) Tj ET
+BT /F1 8 Tf 454 28 Td (Confidential | Page 13 of 17) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 30 0 R >>
+endobj
+30 0 obj
+<< /Length 1622 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.09 0.15 0.24 rg BT /F2 9 Tf 48 720 Td (Request) Tj ET
+0.055 0.13 0.24 rg 48 664 516 44 re f
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 694 Td (GET /api/profile HTTP/1.1) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 684 Td (Host: localhost:4173) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 674 Td (X-Lab-User: alice) Tj ET
+0.09 0.15 0.24 rg BT /F2 9 Tf 48 652 Td (Response) Tj ET
+0.055 0.13 0.24 rg 48 526 516 114 re f
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 626 Td (HTTP/1.1 200 OK) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 616 Td () Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 606 Td ({) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 596 Td (  "id": "u-alice",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 586 Td (  "name": "Alice Analyst",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 576 Td (  "org": "acme",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 566 Td (  "role": "user",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 556 Td (  "email": "alice@acmeflow.local",) Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 546 Td (  "passwordResetToken": "lab-reset-token-not-a-secret") Tj ET
+0.9 0.94 0.98 rg BT /F1 7 Tf 58 536 Td (}) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 514 Td (Caption: Captured from the controlled local AcmeFlow server in vulnerable mode. Values are synthetic training data; no) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 503 Td (production system was tested.) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 28 Td (Sayed Khashana - Web & API Security Researcher) Tj ET
+BT /F1 8 Tf 454 28 Td (Confidential | Page 14 of 17) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 32 0 R >>
+endobj
+32 0 obj
+<< /Length 9592 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.09 0.15 0.24 rg BT /F2 22 Tf 48 720 Td (5. Remediation Strategy) Tj ET
+0.84 0.87 0.9 RG 1 w 48 693 m 564 693 l S
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 676 Td (5.1 Per Finding Remediation Matrix) Tj ET
+0.84 0.87 0.9 RG 1 w 48 660 m 564 660 l S
+0.055 0.13 0.24 rg 48 623 70 20 re f
+1 1 1 rg BT /F2 7 Tf 53 629 Td (ID) Tj ET
+0.055 0.13 0.24 rg 118 623 145 20 re f
+1 1 1 rg BT /F2 7 Tf 123 629 Td (Root Cause) Tj ET
+0.055 0.13 0.24 rg 263 623 170 20 re f
+1 1 1 rg BT /F2 7 Tf 268 629 Td (Remediation) Tj ET
+0.055 0.13 0.24 rg 433 623 60 20 re f
+1 1 1 rg BT /F2 7 Tf 438 629 Td (Status) Tj ET
+0.055 0.13 0.24 rg 493 623 71 20 re f
+1 1 1 rg BT /F2 7 Tf 498 629 Td (Retest) Tj ET
+0.97 0.975 0.97 rg 48 575 70 48 re f
+0.84 0.87 0.9 RG 1 w 48 575 m 118 575 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 611 Td (SK-WEB-001) Tj ET
+0.97 0.975 0.97 rg 118 575 145 48 re f
+0.84 0.87 0.9 RG 1 w 118 575 m 263 575 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 123 611 Td (The vulnerable path performs object) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 123 601 Td (lookup without comparing project) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 123 591 Td (organization to the actor) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 123 581 Td (organization.) Tj ET
+0.97 0.975 0.97 rg 263 575 170 48 re f
+0.84 0.87 0.9 RG 1 w 263 575 m 433 575 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 268 611 Td (Enforce a server-side tenant comparison) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 268 601 Td (after every project lookup.) Tj ET
+0.97 0.975 0.97 rg 433 575 60 48 re f
+0.84 0.87 0.9 RG 1 w 433 575 m 493 575 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 438 611 Td (Resolved) Tj ET
+0.97 0.975 0.97 rg 493 575 71 48 re f
+0.84 0.87 0.9 RG 1 w 493 575 m 564 575 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 498 611 Td (Passed) Tj ET
+0.97 0.975 0.97 rg 48 547 70 28 re f
+0.84 0.87 0.9 RG 1 w 48 547 m 118 547 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 563 Td (SK-WEB-002) Tj ET
+0.97 0.975 0.97 rg 118 547 145 28 re f
+0.84 0.87 0.9 RG 1 w 118 547 m 263 547 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 123 563 Td (The vulnerable route has no) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 123 553 Td (server-side administrator role gate.) Tj ET
+0.97 0.975 0.97 rg 263 547 170 28 re f
+0.84 0.87 0.9 RG 1 w 263 547 m 433 547 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 268 563 Td (Require role=admin on the server before) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 268 553 Td (processing the invitation.) Tj ET
+0.97 0.975 0.97 rg 433 547 60 28 re f
+0.84 0.87 0.9 RG 1 w 433 547 m 493 547 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 438 563 Td (Resolved) Tj ET
+0.97 0.975 0.97 rg 493 547 71 28 re f
+0.84 0.87 0.9 RG 1 w 493 547 m 564 547 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 498 563 Td (Passed) Tj ET
+0.97 0.975 0.97 rg 48 509 70 38 re f
+0.84 0.87 0.9 RG 1 w 48 509 m 118 509 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 535 Td (SK-WEB-003) Tj ET
+0.97 0.975 0.97 rg 118 509 145 38 re f
+0.84 0.87 0.9 RG 1 w 118 509 m 263 509 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 123 535 Td (The vulnerable path accepts request) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 123 525 Td (amount without checking the) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 123 515 Td (authoritative invoice total.) Tj ET
+0.97 0.975 0.97 rg 263 509 170 38 re f
+0.84 0.87 0.9 RG 1 w 263 509 m 433 509 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 268 535 Td (Calculate and validate the payable amount) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 268 525 Td (from server-side invoice state.) Tj ET
+0.97 0.975 0.97 rg 433 509 60 38 re f
+0.84 0.87 0.9 RG 1 w 433 509 m 493 509 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 438 535 Td (Resolved) Tj ET
+0.97 0.975 0.97 rg 493 509 71 38 re f
+0.84 0.87 0.9 RG 1 w 493 509 m 564 509 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 498 535 Td (Passed) Tj ET
+0.97 0.975 0.97 rg 48 471 70 38 re f
+0.84 0.87 0.9 RG 1 w 48 471 m 118 471 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 497 Td (SK-WEB-004) Tj ET
+0.97 0.975 0.97 rg 118 471 145 38 re f
+0.84 0.87 0.9 RG 1 w 118 471 m 263 471 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 123 497 Td (The vulnerable contract identifies) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 123 487 Td (stored titles as raw HTML rather than) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 123 477 Td (encoded content.) Tj ET
+0.97 0.975 0.97 rg 263 471 170 38 re f
+0.84 0.87 0.9 RG 1 w 263 471 m 433 471 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 268 497 Td (Render untrusted titles as text and use) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 268 487 Td (reviewed contextual encoding or sanitization) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 268 477 Td (where markup is required.) Tj ET
+0.97 0.975 0.97 rg 433 471 60 38 re f
+0.84 0.87 0.9 RG 1 w 433 471 m 493 471 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 438 497 Td (Resolved) Tj ET
+0.97 0.975 0.97 rg 493 471 71 38 re f
+0.84 0.87 0.9 RG 1 w 493 471 m 564 471 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 498 497 Td (Passed) Tj ET
+0.97 0.975 0.97 rg 48 433 70 38 re f
+0.84 0.87 0.9 RG 1 w 48 433 m 118 433 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 459 Td (SK-WEB-005) Tj ET
+0.97 0.975 0.97 rg 118 433 145 38 re f
+0.84 0.87 0.9 RG 1 w 118 433 m 263 433 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 123 459 Td (The vulnerable response constructs) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 123 449 Td (the profile without an explicit field) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 123 439 Td (allowlist.) Tj ET
+0.97 0.975 0.97 rg 263 433 170 38 re f
+0.84 0.87 0.9 RG 1 w 263 433 m 433 433 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 268 459 Td (Use a response allowlist that returns only) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 268 449 Td (fields required by the client.) Tj ET
+0.97 0.975 0.97 rg 433 433 60 38 re f
+0.84 0.87 0.9 RG 1 w 433 433 m 493 433 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 438 459 Td (Resolved) Tj ET
+0.97 0.975 0.97 rg 493 433 71 38 re f
+0.84 0.87 0.9 RG 1 w 493 433 m 564 433 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 498 459 Td (Passed) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 421 Td (5.2 Strategic Roadmap) Tj ET
+0.84 0.87 0.9 RG 1 w 48 405 m 564 405 l S
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 388 Td (Phase 1 - Immediate Triage \(0-30 Days\)) Tj ET
+0.84 0.87 0.9 RG 1 w 48 372 m 564 372 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 355 Td (For a comparable real engagement, prioritize authorization boundaries, response data minimization,) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 340 Td (and server-side validation.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 317 Td (Phase 2 - Hardening \(30-90 Days\)) Tj ET
+0.84 0.87 0.9 RG 1 w 48 301 m 564 301 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 284 Td (Centralize authorization policy, introduce secure response schemas, enforce input/output controls,) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 269 Td (and expand regression coverage.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 246 Td (Phase 3 - Continuous Improvement \(90+ Days\)) Tj ET
+0.84 0.87 0.9 RG 1 w 48 230 m 564 230 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 213 Td (Sustain security regression testing, code review, threat modeling, periodic authorized penetration) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 198 Td (testing, and remediation verification. These are recommendations for the simulated engagement.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 175 Td (Retest Summary) Tj ET
+0.84 0.87 0.9 RG 1 w 48 159 m 564 159 l S
+0.055 0.13 0.24 rg 48 122 85 20 re f
+1 1 1 rg BT /F2 7 Tf 53 128 Td (Finding) Tj ET
+0.055 0.13 0.24 rg 133 122 112 20 re f
+1 1 1 rg BT /F2 7 Tf 138 128 Td (Vulnerable Mode) Tj ET
+0.055 0.13 0.24 rg 245 122 235 20 re f
+1 1 1 rg BT /F2 7 Tf 250 128 Td (Secure Mode) Tj ET
+0.055 0.13 0.24 rg 480 122 84 20 re f
+1 1 1 rg BT /F2 7 Tf 485 128 Td (Result) Tj ET
+0.97 0.975 0.97 rg 48 104 85 18 re f
+0.84 0.87 0.9 RG 1 w 48 104 m 133 104 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 110 Td (SK-WEB-001) Tj ET
+0.97 0.975 0.97 rg 133 104 112 18 re f
+0.84 0.87 0.9 RG 1 w 133 104 m 245 104 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 138 110 Td (Behavior succeeded) Tj ET
+0.97 0.975 0.97 rg 245 104 235 18 re f
+0.84 0.87 0.9 RG 1 w 245 104 m 480 104 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 250 110 Td (Secure mode returns 403 Forbidden with tenant_access_denied.) Tj ET
+0.97 0.975 0.97 rg 480 104 84 18 re f
+0.84 0.87 0.9 RG 1 w 480 104 m 564 104 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 485 110 Td (Fixed) Tj ET
+0.97 0.975 0.97 rg 48 86 85 18 re f
+0.84 0.87 0.9 RG 1 w 48 86 m 133 86 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 92 Td (SK-WEB-002) Tj ET
+0.97 0.975 0.97 rg 133 86 112 18 re f
+0.84 0.87 0.9 RG 1 w 133 86 m 245 86 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 138 92 Td (Behavior succeeded) Tj ET
+0.97 0.975 0.97 rg 245 86 235 18 re f
+0.84 0.87 0.9 RG 1 w 245 86 m 480 86 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 250 92 Td (Secure mode returns 403 Forbidden with admin_role_required.) Tj ET
+0.97 0.975 0.97 rg 480 86 84 18 re f
+0.84 0.87 0.9 RG 1 w 480 86 m 564 86 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 485 92 Td (Fixed) Tj ET
+0.97 0.975 0.97 rg 48 58 85 28 re f
+0.84 0.87 0.9 RG 1 w 48 58 m 133 58 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 74 Td (SK-WEB-003) Tj ET
+0.97 0.975 0.97 rg 133 58 112 28 re f
+0.84 0.87 0.9 RG 1 w 133 58 m 245 58 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 138 74 Td (Behavior succeeded) Tj ET
+0.97 0.975 0.97 rg 245 58 235 28 re f
+0.84 0.87 0.9 RG 1 w 245 58 m 480 58 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 250 74 Td (Secure mode returns 422 with server_calculated_total_required) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 250 64 Td (for an altered total.) Tj ET
+0.97 0.975 0.97 rg 480 58 84 28 re f
+0.84 0.87 0.9 RG 1 w 480 58 m 564 58 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 485 74 Td (Fixed) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 28 Td (Sayed Khashana - Web & API Security Researcher) Tj ET
+BT /F1 8 Tf 454 28 Td (Confidential | Page 15 of 17) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 34 0 R >>
+endobj
+34 0 obj
+<< /Length 1508 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.97 0.975 0.97 rg 48 702 85 18 re f
+0.84 0.87 0.9 RG 1 w 48 702 m 133 702 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 708 Td (SK-WEB-004) Tj ET
+0.97 0.975 0.97 rg 133 702 112 18 re f
+0.84 0.87 0.9 RG 1 w 133 702 m 245 702 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 138 708 Td (Behavior succeeded) Tj ET
+0.97 0.975 0.97 rg 245 702 235 18 re f
+0.84 0.87 0.9 RG 1 w 245 702 m 480 702 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 250 708 Td (Secure mode reports encoded rendering.) Tj ET
+0.97 0.975 0.97 rg 480 702 84 18 re f
+0.84 0.87 0.9 RG 1 w 480 702 m 564 702 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 485 708 Td (Fixed) Tj ET
+0.97 0.975 0.97 rg 48 684 85 18 re f
+0.84 0.87 0.9 RG 1 w 48 684 m 133 684 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 690 Td (SK-WEB-005) Tj ET
+0.97 0.975 0.97 rg 133 684 112 18 re f
+0.84 0.87 0.9 RG 1 w 133 684 m 245 684 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 138 690 Td (Behavior succeeded) Tj ET
+0.97 0.975 0.97 rg 245 684 235 18 re f
+0.84 0.87 0.9 RG 1 w 245 684 m 480 684 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 250 690 Td (Secure mode omits passwordResetToken.) Tj ET
+0.97 0.975 0.97 rg 480 684 84 18 re f
+0.84 0.87 0.9 RG 1 w 480 684 m 564 684 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 485 690 Td (Fixed) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 28 Td (Sayed Khashana - Web & API Security Researcher) Tj ET
+BT /F1 8 Tf 454 28 Td (Confidential | Page 16 of 17) Tj ET
+endstream
+endobj
+35 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 37 0 R /F2 38 0 R >> >> /Contents 36 0 R >>
+endobj
+36 0 obj
+<< /Length 7077 >>
+stream
+0.055 0.13 0.24 rg 0 748 612 44 re f
+0.72 0.87 0.31 rg BT /F2 9 Tf 48 770 Td (SK SECURITY) Tj ET
+.96 .97 .98 rg BT /F1 9 Tf 138 770 Td (Security Assessment Report) Tj ET
+0.09 0.15 0.24 rg BT /F2 22 Tf 48 720 Td (6. Appendix) Tj ET
+0.84 0.87 0.9 RG 1 w 48 693 m 564 693 l S
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 676 Td (6.1 Methodology References) Tj ET
+0.84 0.87 0.9 RG 1 w 48 660 m 564 660 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 643 Td (OWASP Web Security Testing Guide; OWASP Top 10 2021; CWE entries cited in the individual findings.) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 628 Td (These references provide taxonomy and testing guidance; they are not evidence of additional testing.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 605 Td (6.2 Tool Inventory) Tj ET
+0.84 0.87 0.9 RG 1 w 48 589 m 564 589 l S
+0.055 0.13 0.24 rg 48 552 130 20 re f
+1 1 1 rg BT /F2 7 Tf 53 558 Td (Tool) Tj ET
+0.055 0.13 0.24 rg 178 552 270 20 re f
+1 1 1 rg BT /F2 7 Tf 183 558 Td (Use) Tj ET
+0.055 0.13 0.24 rg 448 552 116 20 re f
+1 1 1 rg BT /F2 7 Tf 453 558 Td (Version) Tj ET
+0.97 0.975 0.97 rg 48 534 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 534 m 178 534 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 540 Td (Node.js) Tj ET
+0.97 0.975 0.97 rg 178 534 270 18 re f
+0.84 0.87 0.9 RG 1 w 178 534 m 448 534 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 540 Td (Local server, test runner, PDF generator) Tj ET
+0.97 0.975 0.97 rg 448 534 116 18 re f
+0.84 0.87 0.9 RG 1 w 448 534 m 564 534 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 453 540 Td (Version not recorded) Tj ET
+0.97 0.975 0.97 rg 48 516 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 516 m 178 516 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 522 Td (Node test runner) Tj ET
+0.97 0.975 0.97 rg 178 516 270 18 re f
+0.84 0.87 0.9 RG 1 w 178 516 m 448 516 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 522 Td (Security regression tests) Tj ET
+0.97 0.975 0.97 rg 448 516 116 18 re f
+0.84 0.87 0.9 RG 1 w 448 516 m 564 516 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 453 522 Td (Version not recorded) Tj ET
+0.97 0.975 0.97 rg 48 498 130 18 re f
+0.84 0.87 0.9 RG 1 w 48 498 m 178 498 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 504 Td (Docker Compose) Tj ET
+0.97 0.975 0.97 rg 178 498 270 18 re f
+0.84 0.87 0.9 RG 1 w 178 498 m 448 498 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 183 504 Td (Local container orchestration configuration) Tj ET
+0.97 0.975 0.97 rg 448 498 116 18 re f
+0.84 0.87 0.9 RG 1 w 448 498 m 564 498 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 453 504 Td (Version not recorded) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 486 Td (6.3 Testing Limitations) Tj ET
+0.84 0.87 0.9 RG 1 w 48 470 m 564 470 l S
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 453 Td (See Section 2.4. Evidence represents local synthetic requests only. No evidence screenshots were) Tj ET
+0.09 0.15 0.24 rg BT /F1 10 Tf 48 438 Td (available, and none are fabricated.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 415 Td (6.4 Glossary) Tj ET
+0.84 0.87 0.9 RG 1 w 48 399 m 564 399 l S
+0.055 0.13 0.24 rg 48 362 120 20 re f
+1 1 1 rg BT /F2 7 Tf 53 368 Td (Term) Tj ET
+0.055 0.13 0.24 rg 168 362 396 20 re f
+1 1 1 rg BT /F2 7 Tf 173 368 Td (Meaning) Tj ET
+0.97 0.975 0.97 rg 48 334 120 28 re f
+0.84 0.87 0.9 RG 1 w 48 334 m 168 334 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 350 Td (BOLA) Tj ET
+0.97 0.975 0.97 rg 168 334 396 28 re f
+0.84 0.87 0.9 RG 1 w 168 334 m 564 334 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 173 350 Td (Broken Object Level Authorization: an object is accessed without validating the caller may access that) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 173 340 Td (object.) Tj ET
+0.97 0.975 0.97 rg 48 306 120 28 re f
+0.84 0.87 0.9 RG 1 w 48 306 m 168 306 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 322 Td (BFLA) Tj ET
+0.97 0.975 0.97 rg 168 306 396 28 re f
+0.84 0.87 0.9 RG 1 w 168 306 m 564 306 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 173 322 Td (Broken Function Level Authorization: a privileged function is executed without validating role or) Tj ET
+0.09 0.15 0.24 rg BT /F1 7 Tf 173 312 Td (permission.) Tj ET
+0.97 0.975 0.97 rg 48 288 120 18 re f
+0.84 0.87 0.9 RG 1 w 48 288 m 168 288 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 294 Td (Retest) Tj ET
+0.97 0.975 0.97 rg 168 288 396 18 re f
+0.84 0.87 0.9 RG 1 w 168 288 m 564 288 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 173 294 Td (Verification that the documented behavior is blocked after remediation.) Tj ET
+0.09 0.15 0.24 rg BT /F2 14 Tf 48 276 Td (6.5 Evidence Index) Tj ET
+0.84 0.87 0.9 RG 1 w 48 260 m 564 260 l S
+0.055 0.13 0.24 rg 48 223 90 20 re f
+1 1 1 rg BT /F2 7 Tf 53 229 Td (Finding) Tj ET
+0.055 0.13 0.24 rg 138 223 280 20 re f
+1 1 1 rg BT /F2 7 Tf 143 229 Td (Evidence files) Tj ET
+0.055 0.13 0.24 rg 418 223 146 20 re f
+1 1 1 rg BT /F2 7 Tf 423 229 Td (Report section) Tj ET
+0.97 0.975 0.97 rg 48 205 90 18 re f
+0.84 0.87 0.9 RG 1 w 48 205 m 138 205 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 211 Td (SK-WEB-001) Tj ET
+0.97 0.975 0.97 rg 138 205 280 18 re f
+0.84 0.87 0.9 RG 1 w 138 205 m 418 205 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 143 211 Td (evidence/SK-WEB-001/request.txt; response.txt) Tj ET
+0.97 0.975 0.97 rg 418 205 146 18 re f
+0.84 0.87 0.9 RG 1 w 418 205 m 564 205 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 423 211 Td (4 - SK-WEB-001) Tj ET
+0.97 0.975 0.97 rg 48 187 90 18 re f
+0.84 0.87 0.9 RG 1 w 48 187 m 138 187 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 193 Td (SK-WEB-002) Tj ET
+0.97 0.975 0.97 rg 138 187 280 18 re f
+0.84 0.87 0.9 RG 1 w 138 187 m 418 187 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 143 193 Td (evidence/SK-WEB-002/request.txt; response.txt) Tj ET
+0.97 0.975 0.97 rg 418 187 146 18 re f
+0.84 0.87 0.9 RG 1 w 418 187 m 564 187 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 423 193 Td (4 - SK-WEB-002) Tj ET
+0.97 0.975 0.97 rg 48 169 90 18 re f
+0.84 0.87 0.9 RG 1 w 48 169 m 138 169 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 175 Td (SK-WEB-003) Tj ET
+0.97 0.975 0.97 rg 138 169 280 18 re f
+0.84 0.87 0.9 RG 1 w 138 169 m 418 169 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 143 175 Td (evidence/SK-WEB-003/request.txt; response.txt) Tj ET
+0.97 0.975 0.97 rg 418 169 146 18 re f
+0.84 0.87 0.9 RG 1 w 418 169 m 564 169 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 423 175 Td (4 - SK-WEB-003) Tj ET
+0.97 0.975 0.97 rg 48 151 90 18 re f
+0.84 0.87 0.9 RG 1 w 48 151 m 138 151 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 157 Td (SK-WEB-004) Tj ET
+0.97 0.975 0.97 rg 138 151 280 18 re f
+0.84 0.87 0.9 RG 1 w 138 151 m 418 151 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 143 157 Td (evidence/SK-WEB-004/request.txt; response.txt) Tj ET
+0.97 0.975 0.97 rg 418 151 146 18 re f
+0.84 0.87 0.9 RG 1 w 418 151 m 564 151 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 423 157 Td (4 - SK-WEB-004) Tj ET
+0.97 0.975 0.97 rg 48 133 90 18 re f
+0.84 0.87 0.9 RG 1 w 48 133 m 138 133 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 53 139 Td (SK-WEB-005) Tj ET
+0.97 0.975 0.97 rg 138 133 280 18 re f
+0.84 0.87 0.9 RG 1 w 138 133 m 418 133 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 143 139 Td (evidence/SK-WEB-005/request.txt; response.txt) Tj ET
+0.97 0.975 0.97 rg 418 133 146 18 re f
+0.84 0.87 0.9 RG 1 w 418 133 m 564 133 l S
+0.09 0.15 0.24 rg BT /F1 7 Tf 423 139 Td (4 - SK-WEB-005) Tj ET
+0.34 0.4 0.49 rg BT /F1 8 Tf 48 28 Td (Sayed Khashana - Web & API Security Researcher) Tj ET
+BT /F1 8 Tf 454 28 Td (Confidential | Page 17 of 17) Tj ET
+endstream
+endobj
+37 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+38 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+39 0 obj
+<< /Title (Security Assessment Report - AcmeFlow) /Author (Sayed Khashana - Web & API Security Researcher) /Subject (Simulated Web Application Penetration Test) /Keywords (Web Security, API Security, Penetration Testing, BOLA, BFLA, XSS) >>
+endobj
+xref
+0 40
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000225 00000 n 
+0000000363 00000 n 
+0000001276 00000 n 
+0000001414 00000 n 
+0000006765 00000 n 
+0000006903 00000 n 
+0000011973 00000 n 
+0000012112 00000 n 
+0000019109 00000 n 
+0000019249 00000 n 
+0000024137 00000 n 
+0000024277 00000 n 
+0000026412 00000 n 
+0000026552 00000 n 
+0000031282 00000 n 
+0000031422 00000 n 
+0000033644 00000 n 
+0000033784 00000 n 
+0000038554 00000 n 
+0000038694 00000 n 
+0000040891 00000 n 
+0000041031 00000 n 
+0000045842 00000 n 
+0000045982 00000 n 
+0000047150 00000 n 
+0000047290 00000 n 
+0000051984 00000 n 
+0000052124 00000 n 
+0000053799 00000 n 
+0000053939 00000 n 
+0000063584 00000 n 
+0000063724 00000 n 
+0000065285 00000 n 
+0000065425 00000 n 
+0000072555 00000 n 
+0000072626 00000 n 
+0000072702 00000 n 
+trailer
+<< /Size 40 /Root 1 0 R /Info 39 0 R >>
+startxref
+72959
+%%EOF

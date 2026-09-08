@@ -1,0 +1,6 @@
+const test=require('node:test'); const assert=require('node:assert/strict'); const {spawn}=require('node:child_process');
+async function lab(mode){const port=mode==='secure'?4181:4180;const p=spawn(process.execPath,['api/server.js'],{env:{...process.env,PORT:port,SECURITY_MODE:mode}});await new Promise(r=>setTimeout(r,250));return {p,base:`http://127.0.0.1:${port}`}}
+async function req(base,path,opts={}){return fetch(base+path,{...opts,headers:{'x-lab-user':'alice','content-type':'application/json',...(opts.headers||{})}})}
+test('BOLA succeeds only in vulnerable mode',async()=>{let x=await lab('vulnerable');let r=await req(x.base,'/api/projects/p-orbit-9');assert.equal(r.status,200);x.p.kill();x=await lab('secure');r=await req(x.base,'/api/projects/p-orbit-9');assert.equal(r.status,403);x.p.kill()});
+test('admin function is blocked for a non-admin in secure mode',async()=>{const x=await lab('secure');const r=await req(x.base,'/api/admin/users/invite',{method:'POST',body:JSON.stringify({email:'test@lab.local',role:'admin'})});assert.equal(r.status,403);x.p.kill()});
+test('server-calculated invoice total is enforced in secure mode',async()=>{const x=await lab('secure');const r=await req(x.base,'/api/invoices/i-acme-77/pay',{method:'POST',body:JSON.stringify({amount:1,currency:'USD'})});assert.equal(r.status,422);x.p.kill()});

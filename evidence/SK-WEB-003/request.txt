@@ -1,0 +1,5 @@
+POST /api/invoices/i-acme-77/pay HTTP/1.1
+Host: localhost:4173
+X-Lab-User: alice
+
+{"amount":1,"currency":"USD"}

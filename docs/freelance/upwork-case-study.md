@@ -1,0 +1,3 @@
+# Simulated Web Application Security Assessment
+
+**Project:** AcmeFlow local SaaS security assessment simulation. **Objective:** demonstrate an end-to-end freelance-ready methodology. The approach mapped the attack surface, compared controlled roles and tenants, validated five findings, documented impact and verified secure-mode fixes. Deliverables: scope, ROE, test plan, threat model, report, evidence, remediation and retest. **Lessons learned:** meaningful authorization testing needs two tenants and distinct roles; a finding is more valuable when the fix is demonstrably verified. This is not a paid engagement or real client claim.

@@ -1,0 +1,5 @@
+POST /api/admin/users/invite HTTP/1.1
+Host: localhost:4173
+X-Lab-User: bob
+
+{"email":"controlled-user@lab.local","role":"admin"}

@@ -1,0 +1,15 @@
+HTTP/1.1 200 OK
+
+{
+  "invoice": "i-acme-77",
+  "acceptedAmount": 1,
+  "status": "paid",
+  "audit": {
+    "eventId": "642b7b78-6de6-41ed-8157-1cc66a836b2e",
+    "action": "invoice.pay",
+    "actor": "u-alice",
+    "outcome": "client_amount_trusted",
+    "securityMode": "vulnerable",
+    "timestamp": "2026-09-07T23:16:20.726Z"
+  }
+}

@@ -1,0 +1,3 @@
+# Web Application Security Assessment Service
+
+I assess web applications and REST APIs for authorization flaws, tenant isolation failures, business-logic weaknesses, unsafe input handling and unnecessary data exposure. Clients provide a written authorization, scoped environment, test accounts, API documentation and an emergency contact. Deliverables include scope, validated findings with evidence, business impact, practical remediation and optional retesting. Social engineering, DoS and unapproved third-party testing are excluded. Communication is structured around agreed checkpoints and an escalation path.

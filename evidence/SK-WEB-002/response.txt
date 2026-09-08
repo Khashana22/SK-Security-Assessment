@@ -1,0 +1,14 @@
+HTTP/1.1 201 Created
+
+{
+  "invited": "controlled-user@lab.local",
+  "role": "admin",
+  "audit": {
+    "eventId": "ce5494a6-3799-4979-8967-56289272f8c7",
+    "action": "admin.invite",
+    "actor": "u-bob",
+    "outcome": "function_authorization_missing",
+    "securityMode": "vulnerable",
+    "timestamp": "2026-09-07T23:16:20.716Z"
+  }
+}
