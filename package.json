@@ -4,5 +4,5 @@
   "private": true,
   "description": "Local-only simulated web application security assessment portfolio demonstration.",
   "scripts": { "start": "node api/server.js", "test": "node --test tests/security/*.test.js", "lint": "node --check api/server.js && node --check scripts/capture-evidence.js && node --check scripts/generate-pdf.js && node --check scripts/publish-report.js", "capture": "node scripts/capture-evidence.js", "report": "node scripts/generate-pdf.js && node scripts/publish-report.js" },
-  "engines": { "node": ">=20" }, "license": "MIT"
+  "engines": { "node": "20.x" }, "license": "MIT"
 }
