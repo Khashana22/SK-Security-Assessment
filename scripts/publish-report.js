@@ -1,6 +1,6 @@
 const fs=require('node:fs');
 const path=require('node:path');
-const root=path.join(__dirname,'..');
+const root=path.resolve(__dirname,'..');
 const name='web-application-security-assessment.pdf';
 const source=path.join(root,'report',name);
 const destination=path.join(root,'public','report',name);
