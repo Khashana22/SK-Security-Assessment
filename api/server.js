@@ -2,7 +2,7 @@ const http = require('node:http');
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
-const ROOT = path.join(__dirname, '..');
+const ROOT = process.env.VERCEL ? process.cwd() : path.join(__dirname, '..');
 const port = Number(process.env.PORT || 4173);
 const secure = process.env.SECURITY_MODE === 'secure';
 const projects = { 'p-acme-1': { id:'p-acme-1', org:'acme', name:'Website refresh', owner:'Alice', budget:18000 }, 'p-orbit-9': { id:'p-orbit-9', org:'orbit', name:'Merger workspace', owner:'Charlie', budget:72000 } };
@@ -13,7 +13,7 @@ function json(res,status,data){ res.writeHead(status, {'content-type':'applicati
 function body(req){ return new Promise((ok,fail)=>{let d='';req.on('data',c=>d+=c);req.on('end',()=>{try{ok(JSON.parse(d||'{}'))}catch(e){fail(e)}})}) }
 function audit(action, req, outcome){ return { eventId:crypto.randomUUID(), action, actor:actor(req).id, outcome, securityMode:secure?'secure':'vulnerable', timestamp:new Date().toISOString() }; }
 const server=http.createServer(async(req,res)=>{
- const url=new URL(req.url,`http://${req.headers.host}`); const method=req.method;
+ const url=new URL(req.url,`http://${req.headers.host || 'localhost'}`); const method=req.method;
  if(url.pathname==='/health') return json(res,200,{status:'ok',mode:secure?'secure':'vulnerable',labOnly:true});
  if(url.pathname==='/api/auth/login'&&method==='POST') return json(res,200,{token:'lab-session-alice', user:users.alice, notice:'Local training account only'});
  if(url.pathname.startsWith('/api/projects/')&&method==='GET') { const p=projects[url.pathname.split('/').pop()]; if(!p)return json(res,404,{error:'not_found'}); if(secure&&p.org!==actor(req).org)return json(res,403,{error:'tenant_access_denied',audit:audit('project.read',req,'blocked')}); return json(res,200,{...p,audit:audit('project.read',req,secure?'allowed':'authorization_not_enforced')}); }
@@ -26,4 +26,9 @@ const server=http.createServer(async(req,res)=>{
  if(url.pathname==='/report/web-application-security-assessment.pdf') { const reportFile=path.join(ROOT,'public','report','web-application-security-assessment.pdf'); return fs.readFile(reportFile,(e,data)=>{if(e)return json(res,404,{error:'not_found'});res.writeHead(200,{'content-type':'application/pdf','content-disposition':'inline; filename="web-application-security-assessment.pdf"','cache-control':'public, max-age=0'});res.end(data)}); }
  let file=url.pathname==='/'?'app/index.html':'app'+url.pathname; file=path.normalize(path.join(ROOT,file)); if(!file.startsWith(path.join(ROOT,'app')))return json(res,403,{error:'forbidden'}); fs.readFile(file,(e,data)=>{if(e)return json(res,404,{error:'not_found'}); const ext=path.extname(file);res.writeHead(200,{'content-type':ext==='.css'?'text/css':ext==='.js'?'application/javascript':'text/html; charset=utf-8'});res.end(data)});
 });
-server.listen(port,()=>console.log(`AcmeFlow lab listening on http://localhost:${port} (${secure?'secure':'vulnerable'} mode)`));
+if (require.main === module) {
+  server.listen(port, () => console.log(`AcmeFlow lab listening on http://localhost:${port} (${secure ? 'secure' : 'vulnerable'} mode)`));
+}
+const handler = (req, res) => server.emit('request', req, res);
+handler.server = server;
+module.exports = handler;
