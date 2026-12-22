@@ -3,6 +3,10 @@
 **Sayed Khashana — Web & API Security Researcher**  
 GitHub: [@Khashana22](https://github.com/Khashana22)
 
+[![CI](https://github.com/Khashana22/SK-Security-Assessment/actions/workflows/ci.yml/badge.svg)](https://github.com/Khashana22/SK-Security-Assessment/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-black?logo=vercel)](https://sk-security-assessment-hl83.vercel.app/)
+
 > *"I don't just scan applications. I investigate how they can actually fail."*
 
 An end-to-end simulated web application penetration testing engagement demonstrating how I investigate security failures from scope definition through vulnerability validation, evidence preservation, remediation, and retesting.
@@ -260,7 +264,7 @@ git clone https://github.com/Khashana22/sk-security-assessment.git
 cd sk-security-assessment
 
 # 2. Configure environment
-copy .env.example .env
+cp .env.example .env
 
 # 3. Build/publish the 17-page security report
 npm run report
